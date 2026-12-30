@@ -4,7 +4,16 @@
 
 选择城市、学历和工作路线，逐年比较到手收入、存款与重大开支。所有假设都可以回到页面核对。
 
+[![切换到净资产，把指针移到 32 岁，三条路径在同一年份的模拟结果会并排显示。](./docs-preview/screen.jpg)](https://damocles1-study.github.io/career-ledger/#curve)
+
+*页面截图 · 切换到净资产，把指针移到 32 岁，三条路径在同一年份的模拟结果会并排显示。 点击图片进入页面。*
+
+<details>
+<summary>展开图解</summary>
+
 [![比较本科与硕士两种学制的入职时间](./docs-preview/guide.svg)](https://damocles1-study.github.io/career-ledger/#setup)
+
+</details>
 
 ## 读两年硕士和读三年，差在哪儿？
 
