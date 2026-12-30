@@ -1,6 +1,18 @@
 # 路线台账 · 体制内 vs 大厂
 
-在线地址：https://damocles1-study.github.io/career-ledger/
+**[打开测算页](https://damocles1-study.github.io/career-ledger/)** · [切换学制](https://damocles1-study.github.io/career-ledger/#setup)
+
+选择城市、学历和工作路线，逐年比较到手收入、存款与重大开支。所有假设都可以回到页面核对。
+
+[![比较本科与硕士两种学制的入职时间](./docs-preview/guide.svg)](https://damocles1-study.github.io/career-ledger/#setup)
+
+## 读两年硕士和读三年，差在哪儿？
+
+打开[选路线](https://damocles1-study.github.io/career-ledger/#setup)，点「要不要读研」，把「读研年限」设为 2 年。到「本科 vs 研究生」找到上海大厂的硕士一行，记下入职年龄和「追平本科」一栏。只把年限改成 3 年，再看一次。
+
+回到「存款曲线」，在「累计到手」和「净资产」之间切换，比较两条线相交的位置。年限、花费和收入都采用页面当前假设，可以用「复制当前设置的链接」保存这次比较。
+
+## 页面能比较什么
 
 上海、苏南（苏州 / 南京 / 无锡常州）、苏中、苏北六个地区，11 条路线（公务员、乡镇公务员、选调生、事业编、中小学教师、高校行政、国企、银行、互联网大厂、中小厂、外企）按年模拟到退休：
 
