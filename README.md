@@ -1,41 +1,40 @@
-# 路线台账 · 体制内 vs 大厂
+# 路线台账
 
-**[打开测算页](https://damocles1-study.github.io/career-ledger/)** · [切换学制](https://damocles1-study.github.io/career-ledger/#setup)
+**[在线测算](https://damocles1-study.github.io/career-ledger/)** · [切换学制](https://damocles1-study.github.io/career-ledger/#setup) · [看职业曲线](https://damocles1-study.github.io/career-ledger/#curve) · [参数和出处](https://damocles1-study.github.io/career-ledger/#src) · [下载源码](https://github.com/Damocles1-study/career-ledger/archive/refs/heads/main.zip)
 
-选择城市、学历和工作路线，逐年比较到手收入、存款与重大开支。所有假设都可以回到页面核对。
+如果多读一年书，少工作的一年要多久才能补回来？选两到四种工作路线，把入职、住房和家庭支出放到同一条时间轴上比较。
 
-[![切换到净资产，把指针移到 32 岁，三条路径在同一年份的模拟结果会并排显示。](./docs-preview/screen.jpg)](https://damocles1-study.github.io/career-ledger/#curve)
+[![上海大厂本科与硕士、苏州公务员本科的三条净资产曲线](docs-preview/screen.jpg)](https://damocles1-study.github.io/career-ledger/#curve)
 
-*页面截图 · 切换到净资产，把指针移到 32 岁，三条路径在同一年份的模拟结果会并排显示。 点击图片进入页面。*
+*把鼠标移到曲线上，或在手机上按住。竖线会把三条路线对齐到同一个年龄。图中金额全部来自假设测算。*
 
-<details>
-<summary>展开图解</summary>
+## 把同一个选择做两遍
 
-[![比较本科与硕士两种学制的入职时间](./docs-preview/guide.svg)](https://damocles1-study.github.io/career-ledger/#setup)
+[打开设置](https://damocles1-study.github.io/career-ledger/#setup)，点「要不要读研」。先把「读研年限」调到 2 年，记下「本科 vs 研究生」表中的入职年龄和追平年龄。只把学制改成 3 年，再看一遍。
 
-</details>
+[![选中读研方案，三条路线的岗位、城市和学历都可以单独改](docs-preview/setup.jpg)](https://damocles1-study.github.io/career-ledger/#setup)
 
-## 读两年硕士和读三年，差在哪儿？
+*职业和城市都可以换。做这次对照时先别动其他条件，才能看出那一年造成了多大影响。*
 
-打开[选路线](https://damocles1-study.github.io/career-ledger/#setup)，点「要不要读研」，把「读研年限」设为 2 年。到「本科 vs 研究生」找到上海大厂的硕士一行，记下入职年龄和「追平本科」一栏。只把年限改成 3 年，再看一次。
+[![表格列出入职年龄、到手收入和追平本科的时间](docs-preview/degree.jpg)](https://damocles1-study.github.io/career-ledger/#degree)
 
-回到「存款曲线」，在「累计到手」和「净资产」之间切换，比较两条线相交的位置。年限、花费和收入都采用页面当前假设，可以用「复制当前设置的链接」保存这次比较。
+*这个预设中，上海大厂硕士的入职年龄从 24 岁变成 25 岁，第一次追平本科净资产的年龄从 34 岁变成 43 岁。换一组参数，结论也会变。*
 
-## 页面能比较什么
+如果某年的现金跌了一截，切换到[买房](https://damocles1-study.github.io/career-ledger/#house)，再看「净资产」和「现金 + 公积金」两种口径。前者还包含房子现值减去剩余房贷。想看工资以外的取舍，可以跳到[时间成本](https://damocles1-study.github.io/career-ledger/#time)和[钱以外](https://damocles1-study.github.io/career-ledger/#soft)。
 
-上海、苏南（苏州 / 南京 / 无锡常州）、苏中、苏北六个地区，11 条路线（公务员、乡镇公务员、选调生、事业编、中小学教师、高校行政、国企、银行、互联网大厂、中小厂、外企）按年模拟到退休：
+## 哪些数可以改
 
-- 到手收入、公积金、职业年金，企业路线现算五险一金与个税
-- 存款／净资产曲线，结婚、买车、养娃、买房事件
-- 本科 / 硕士 / 博士三种学历，追平年龄
-- 男女双视角：退休年龄、养老金年数、婚嫁习俗、生育对职业的影响
-- 上岸概率乘回去的期望值；体制内财政、AI 冲击、35 岁三类情景
-- 钱以外的维度加权打分
+模型包括六组地区、11 条职业路线与本科、硕士、博士三种学历。默认值沿用 2026 年 11 月的项目口径。岗位收入、录用概率和未来情景都包含假设，不能据此推断个人薪资、录用结果或政策待遇。
 
-纯静态页面，无外部依赖，所有计算在浏览器本地完成。
+[数据表](data.js)列出城市、职业和情景参数。[计算脚本](app.js)中的 `income()` 与 `simulate()` 逐年计算收入、支出和资产。无需后端，解压源码后双击 `index.html` 即可使用。项目借助 AI 开发。
 
-## 改数据
+## 复核学制切换
 
-所有口径集中在 `data.js`（城市、路线、情景、性别默认值），模型在 `app.js` 的 `income()` 与 `simulate()`。数据为 2026 年 11 月口径，出处见页面最后一节。
+用 `python3 -m http.server 8080 --bind 127.0.0.1` 启动页面。[浏览器测试](tests/browser.cjs)在两年和三年学制间来回切换，检查复原后数值一致，并核对两条资产曲线确实不同。
 
-本页只做决策辅助，不构成就业或投资建议。
+在有 Node.js 和 Chrome 的独立测试副本中，可安装 `playwright` 复查交互。下面两条命令需要保持本地服务运行。
+
+```sh
+npm install --no-save --package-lock=false playwright
+node tests/browser.cjs
+```
